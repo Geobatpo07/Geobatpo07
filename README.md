@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2500&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=100&lines=%24+boot+geobatpo07.sys;Geovany+Batista+Polo+LAGUERRE;Software+%26+Data+Engineer+%7C+Applied+Mathematics" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2500&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=100&lines=%24+boot+geobatpo07.sys;Geovany+LAGUERRE;Software+%26+Data+Engineer+%7C+Applied+Mathematics" alt="Typing SVG" />
 
 </div>
 
@@ -13,7 +13,7 @@
 </div>
 
 ```
-geovany_batista_polo_laguerre
+geovany_laguerre
 ──────────────────────────────────────────────────────────────
 role          : software & data engineer
 core_stack    : C#/.NET · Java/Spring Boot · Python · Data Science/ML
