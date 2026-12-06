@@ -91,7 +91,7 @@ portfolio     : geovanylaguerre.net
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Geobatpo07/cal.diy/pull/2) in [Geobatpo07/cal.diy](https://github.com/Geobatpo07/cal.diy)
+1. 💪 Opened PR [#6](https://github.com/Geobatpo07/geobatpo07.github.io/pull/6) in [Geobatpo07/geobatpo07.github.io](https://github.com/Geobatpo07/geobatpo07.github.io)
 <!--END_SECTION:activity-->
 
 ---
