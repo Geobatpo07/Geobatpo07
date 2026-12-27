@@ -99,40 +99,38 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-128%20hrs%2017%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 277.5 kB Used in GitHub's Storage 
+> 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 361 Contributions in the Year 2026
+> 🏆 706 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 150 Public Repositories 
+> 📜 156 Public Repositories 
  > 
-> 🔑 14 Private Repositories 
+> 🔑 0 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                206 commits         ███████░░░░░░░░░░░░░░░░░░   26.51 % 
-🌆 Daytime                167 commits         █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
-🌃 Evening                183 commits         ██████░░░░░░░░░░░░░░░░░░░   23.55 % 
-🌙 Night                  221 commits         ███████░░░░░░░░░░░░░░░░░░   28.44 % 
+🌞 Morning                234 commits         ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
+🌆 Daytime                216 commits         ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+🌃 Evening                227 commits         ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+🌙 Night                  285 commits         ███████░░░░░░░░░░░░░░░░░░   29.63 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   160 commits         █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-Tuesday                  100 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-Wednesday                153 commits         █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-Thursday                 75 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-Friday                   94 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
-Saturday                 76 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
-Sunday                   119 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Monday                   218 commits         ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
+Tuesday                  117 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Wednesday                181 commits         █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
+Thursday                 51 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Friday                   73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+Saturday                 112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+Sunday                   210 commits         █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
 ```
 
 
@@ -142,32 +140,33 @@ Sunday                   119 commits         ████░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Python                   1 hr 48 mins        ██████████░░░░░░░░░░░░░░░   40.08 % 
-YAML                     45 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
-TypeScript               34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
-Markdown                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
-Bash                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
+Bash                     33 mins             ████████░░░░░░░░░░░░░░░░░   30.22 % 
+Go                       26 mins             ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
+HTML                     22 mins             █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+Markdown                 20 mins             █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
 
 🐱‍💻 Projects: 
-scientific-assistant     2 hrs 26 mins       ██████████████░░░░░░░░░░░   54.21 % 
-stories                  2 hrs               ███████████░░░░░░░░░░░░░░   44.71 % 
-geo-claude-plugins       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+SuiviCampagne            51 mins             ████████████░░░░░░░░░░░░░   46.91 % 
+cal.diy                  48 mins             ███████████░░░░░░░░░░░░░░   43.97 % 
+SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   16 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
-Java                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-C#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+Python                   11 repos            █████████░░░░░░░░░░░░░░░░   36.67 % 
+Jupyter Notebook         5 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Java                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+SCSS                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 09:01:29 UTC
+ Last Updated on 27/12/2026 15:33:24 UTC
 <!--END_SECTION:waka-->
 
 ---
