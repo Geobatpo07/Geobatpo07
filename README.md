@@ -99,6 +99,8 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-189%20hrs%2014%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -140,17 +142,18 @@ Sunday                   210 commits         █████░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Bash                     33 mins             ████████░░░░░░░░░░░░░░░░░   30.22 % 
-Go                       26 mins             ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
-HTML                     22 mins             █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
-Markdown                 20 mins             █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
-Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+Markdown                 34 mins             ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
+Bash                     33 mins             ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
+Go                       26 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
+HTML                     22 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+SQL                      21 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
 
 🐱‍💻 Projects: 
-SuiviCampagne            51 mins             ████████████░░░░░░░░░░░░░   46.91 % 
-cal.diy                  48 mins             ███████████░░░░░░░░░░░░░░   43.97 % 
-SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
-geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
+SuiviCampagne            51 mins             █████████░░░░░░░░░░░░░░░░   34.22 % 
+cal.diy                  48 mins             ████████░░░░░░░░░░░░░░░░░   32.08 % 
+preparation_bnp          40 mins             ███████░░░░░░░░░░░░░░░░░░   27.04 % 
+SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 ```
 
 **I Mostly Code in Python** 
@@ -166,7 +169,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 15:33:24 UTC
+ Last Updated on 28/12/2026 09:38:41 UTC
 <!--END_SECTION:waka-->
 
 ---
