@@ -47,7 +47,7 @@ portfolio     : geovanylaguerre.net
 
 | Project | Description | Stack | ⭐ |
 |---|---|---|:---:|
-| [**DataHut-DuckHouse**](https://github.com/Geobatpo07/datahut-duckhouse) | Multi-tenant hybrid analytics platform: lakehouse architecture with DuckDB compute, Apache Iceberg tables, Arrow Flight transport, dbt modeling, Trino federation | DuckDB · Iceberg · Arrow Flight · dbt · Trino | <!--STARS:datahut-duckhouse-->12<!--/STARS--> |
+| [**DataHut-DuckHouse**](https://github.com/Geobatpo07/datahut-duckhouse) | Multi-tenant hybrid analytics platform: lakehouse architecture with DuckDB compute, Apache Iceberg tables, Arrow Flight transport, dbt modeling, Trino federation | DuckDB · Iceberg · Arrow Flight · dbt · Trino | <!--STARS:datahut-duckhouse-->13<!--/STARS--> |
 | **Zétwal** — full-stack AI platform for career & academic guidance for francophone Caribbean youth, multi-questionnaire RIASEC scoring engine | *(private repo)* | ASP.NET Core · PostgreSQL/pgvector · Redis · SignalR · Next.js | — |
 | [**Scientific Assistant**](https://github.com/Geobatpo07/scientific-assistant) | Fully local multi-agent research framework: symbolic computation, numerical methods, retrieval-augmented reasoning | Ollama · ChromaDB · FAISS · LangChain · LangGraph | <!--STARS:scientific-assistant-->4<!--/STARS--> |
 | **Stories** — personal platform documenting a scientific research journey, DDD architecture | *(private repo)* | Next.js · TypeScript · DuckDB | — |
