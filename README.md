@@ -99,7 +99,7 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-189%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-189%20hrs%2055%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -142,18 +142,18 @@ Sunday                   210 commits         █████░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Markdown                 34 mins             ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
-Bash                     33 mins             ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
-Go                       26 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-HTML                     22 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-SQL                      21 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+Python                   54 mins             ███████░░░░░░░░░░░░░░░░░░   27.21 % 
+Markdown                 34 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+Bash                     33 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+Go                       26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
+HTML                     22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 
 🐱‍💻 Projects: 
-SuiviCampagne            51 mins             █████████░░░░░░░░░░░░░░░░   34.22 % 
-cal.diy                  48 mins             ████████░░░░░░░░░░░░░░░░░   32.08 % 
-preparation_bnp          40 mins             ███████░░░░░░░░░░░░░░░░░░   27.04 % 
-SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
-geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+preparation_bnp          1 hr 30 mins        ███████████░░░░░░░░░░░░░░   45.28 % 
+SuiviCampagne            51 mins             ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
+cal.diy                  48 mins             ██████░░░░░░░░░░░░░░░░░░░   24.06 % 
+SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
 ```
 
 **I Mostly Code in Python** 
@@ -169,7 +169,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 09:38:41 UTC
+ Last Updated on 29/12/2026 09:22:50 UTC
 <!--END_SECTION:waka-->
 
 ---
