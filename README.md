@@ -99,7 +99,7 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-189%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-190%20hrs%2045%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -107,7 +107,7 @@ portfolio     : geovanylaguerre.net
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 706 Contributions in the Year 2026
+> 🏆 724 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -118,21 +118,21 @@ portfolio     : geovanylaguerre.net
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                234 commits         ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
-🌆 Daytime                216 commits         ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
-🌃 Evening                227 commits         ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
-🌙 Night                  285 commits         ███████░░░░░░░░░░░░░░░░░░   29.63 % 
+🌞 Morning                243 commits         ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+🌆 Daytime                246 commits         ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
+🌃 Evening                250 commits         ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
+🌙 Night                  318 commits         ████████░░░░░░░░░░░░░░░░░   30.09 % 
 ```
-📅 **I'm Most Productive on Monday** 
+📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   218 commits         ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
-Tuesday                  117 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
-Wednesday                181 commits         █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
-Thursday                 51 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
-Friday                   73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
-Saturday                 112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-Sunday                   210 commits         █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+Monday                   226 commits         █████░░░░░░░░░░░░░░░░░░░░   21.38 % 
+Tuesday                  138 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
+Wednesday                192 commits         █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
+Thursday                 53 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+Friday                   74 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+Saturday                 115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Sunday                   259 commits         ██████░░░░░░░░░░░░░░░░░░░   24.50 % 
 ```
 
 
@@ -142,18 +142,18 @@ Sunday                   210 commits         █████░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Python                   54 mins             ███████░░░░░░░░░░░░░░░░░░   27.21 % 
-Markdown                 34 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-Bash                     33 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-Go                       26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-HTML                     22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Markdown                 57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+Python                   54 mins             █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
+Bash                     40 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+SQL                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+Go                       26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
 
 🐱‍💻 Projects: 
-preparation_bnp          1 hr 30 mins        ███████████░░░░░░░░░░░░░░   45.28 % 
-SuiviCampagne            51 mins             ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
-cal.diy                  48 mins             ██████░░░░░░░░░░░░░░░░░░░   24.06 % 
-SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
-geobatpo07.github.io     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+preparation_bnp          1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   33.45 % 
+wedding-dg               1 hr 10 mins        ███████░░░░░░░░░░░░░░░░░░   26.12 % 
+SuiviCampagne            51 mins             █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
+cal.diy                  48 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 **I Mostly Code in Python** 
@@ -169,7 +169,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 09:22:50 UTC
+ Last Updated on 30/12/2026 09:13:24 UTC
 <!--END_SECTION:waka-->
 
 ---
