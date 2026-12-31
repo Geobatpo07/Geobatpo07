@@ -99,7 +99,7 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-190%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-191%20hrs%2055%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -142,18 +142,18 @@ Sunday                   259 commits         ██████░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Markdown                 57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
-Python                   54 mins             █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
-Bash                     40 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
-SQL                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-Go                       26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Markdown                 59 mins             █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Python                   54 mins             █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+TypeScript               43 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Bash                     40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+SQL                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
 
 🐱‍💻 Projects: 
-preparation_bnp          1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   33.45 % 
-wedding-dg               1 hr 10 mins        ███████░░░░░░░░░░░░░░░░░░   26.12 % 
-SuiviCampagne            51 mins             █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
-cal.diy                  48 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
-SalvhOpenmrsManagement   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+wedding-dg               1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   32.97 % 
+preparation_bnp          1 hr 30 mins        ████████░░░░░░░░░░░░░░░░░   30.35 % 
+SuiviCampagne            51 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+cal.diy                  48 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+SalvhOpenmrsManagement   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 ```
 
 **I Mostly Code in Python** 
@@ -169,7 +169,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 09:13:24 UTC
+ Last Updated on 31/12/2026 09:12:45 UTC
 <!--END_SECTION:waka-->
 
 ---
