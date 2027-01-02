@@ -99,7 +99,7 @@ portfolio     : geovanylaguerre.net
 ## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-192%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-197%20hrs%2012%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -107,7 +107,7 @@ portfolio     : geovanylaguerre.net
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 2 Contributions in the Year 2027
+> 🏆 50 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -142,17 +142,17 @@ Sunday                   259 commits         ██████░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Python                   2 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   24.57 % 
-Markdown                 1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-Bash                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
-TypeScript               46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
-Docker                   37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+Python                   4 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   30.81 % 
+Markdown                 2 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
+Bash                     1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
+Rust                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
+TypeScript               48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 🐱‍💻 Projects: 
-datacling                5 hrs 21 mins       ██████████████░░░░░░░░░░░   57.59 % 
-wedding-dg               1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
-preparation_bnp          1 hr 30 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
-cal.diy                  48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+datacling                9 hrs 59 mins       ██████████████████░░░░░░░   72.91 % 
+wedding-dg               1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
+preparation_bnp          1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+cal.diy                  33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
 ```
 
 **I Mostly Code in Python** 
@@ -168,7 +168,7 @@ SCSS                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 09:36:35 UTC
+ Last Updated on 02/01/2027 08:59:08 UTC
 <!--END_SECTION:waka-->
 
 ---
